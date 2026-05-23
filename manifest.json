@@ -1,0 +1,11 @@
+{
+    "name": "QR ツール",
+    "short_name": "QRツール",
+    "description": "QRコードの読み取りと生成",
+    "start_url": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#f4f6f4",
+    "theme_color": "#2d6a4f",
+    "icons": []
+}

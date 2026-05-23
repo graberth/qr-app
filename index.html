@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2d6a4f">
+    <title>QR ツール</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>QR ツール</h1>
+    </header>
+
+    <nav class="tabs">
+        <button class="tab-btn active" data-tab="reader">読み取り</button>
+        <button class="tab-btn" data-tab="generator">生成</button>
+    </nav>
+
+    <!-- 読み取りタブ -->
+    <section id="reader" class="tab-content">
+
+        <div id="qr-reader"></div>
+
+        <div id="result" class="hidden">
+            <p class="result-label">読み取り結果</p>
+            <p id="result-text"></p>
+            <div class="result-actions">
+                <button id="copy-btn">コピー</button>
+                <a id="open-btn" href="#" target="_blank" rel="noopener" class="btn hidden">開く</a>
+            </div>
+        </div>
+
+        <button id="restart-btn" class="hidden secondary">もう一度読み取る</button>
+
+    </section>
+
+    <!-- 生成タブ -->
+    <section id="generator" class="tab-content hidden">
+
+        <div class="input-area">
+            <textarea id="qr-input" placeholder="URLまたはテキストを入力" rows="4"></textarea>
+            <button id="generate-btn">QRコードを生成</button>
+        </div>
+
+        <div id="qr-output" class="hidden">
+            <div id="qr-code"></div>
+            <button id="download-btn">画像をダウンロード</button>
+        </div>
+
+    </section>
+
+    <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
